@@ -182,9 +182,9 @@
           </div>
         </div>
         <div class="hero-visual">
-          <video src="avatars/tae/animations/idle.mp4" poster="avatars/tae/avatar/avatar.webp" autoplay muted loop playsinline
+          <video id="heroVideo" src="avatars/tae/animations/idle.mp4" poster="avatars/tae/avatar/avatar.webp" autoplay muted loop playsinline
                  aria-label="Avatar animato in evidenza"></video>
-          <span class="featured-tag">✦ FEATURED AVATAR · TAE · PERSONA 5 ROYAL</span>
+          <span class="featured-tag" id="heroTag">✦ FEATURED AVATAR · TAE · PERSONA 5 ROYAL</span>
         </div>
       </section>
 
@@ -300,6 +300,18 @@
   btn.addEventListener("click",function(){
     setLang(document.documentElement.lang==="it"?"en":"it");
   });
+  var featuredAvatars=[{"name": "Tae", "label": "TAE · PERSONA 5 ROYAL", "video": "avatars/tae/animations/idle.mp4", "image": "avatars/tae/avatar/avatar.webp"}, {"name": "Amadeus", "label": "AMADEUS · STEINS;GATE 0", "video": "avatars/amadeus/animations/idle.mp4", "image": "avatars/amadeus/avatar/avatar.webp"}];
+  if(featuredAvatars.length>1){
+    var pick=featuredAvatars[Math.floor(Math.random()*featuredAvatars.length)];
+    var hero=document.getElementById("heroVideo");
+    hero.poster=pick.image;
+    hero.src=pick.video;
+    hero.setAttribute("aria-label","Avatar animato "+pick.name);
+    document.getElementById("heroTag").textContent=
+      "✦ FEATURED AVATAR · "+pick.label;
+    hero.load();
+    var pr=hero.play(); if(pr&&pr.catch) pr.catch(function(){});
+  }
   document.querySelectorAll("details").forEach(function(d){
     d.addEventListener("toggle",function(){
       if(d.open){

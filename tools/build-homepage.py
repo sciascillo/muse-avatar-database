@@ -326,9 +326,9 @@ PAGE = """<!DOCTYPE html>
           </div>
         </div>
         <div class="hero-visual">
-          <video src="__FEATURED_VIDEO__" poster="__FEATURED_IMAGE__" autoplay muted loop playsinline
+          <video id="heroVideo" src="__FEATURED_VIDEO__" poster="__FEATURED_IMAGE__" autoplay muted loop playsinline
                  aria-label="Avatar animato in evidenza"></video>
-          <span class="featured-tag">✦ FEATURED AVATAR · __FEATURED_LABEL__</span>
+          <span class="featured-tag" id="heroTag">✦ FEATURED AVATAR · __FEATURED_LABEL__</span>
         </div>
       </section>
 
@@ -387,6 +387,18 @@ __CARDS__
   btn.addEventListener("click",function(){
     setLang(document.documentElement.lang==="it"?"en":"it");
   });
+  var featuredAvatars=__FEATURED_JSON__;
+  if(featuredAvatars.length>1){
+    var pick=featuredAvatars[Math.floor(Math.random()*featuredAvatars.length)];
+    var hero=document.getElementById("heroVideo");
+    hero.poster=pick.image;
+    hero.src=pick.video;
+    hero.setAttribute("aria-label","Avatar animato "+pick.name);
+    document.getElementById("heroTag").textContent=
+      "\u2726 FEATURED AVATAR \u00b7 "+pick.label;
+    hero.load();
+    var pr=hero.play(); if(pr&&pr.catch) pr.catch(function(){});
+  }
   document.querySelectorAll("details").forEach(function(d){
     d.addEventListener("toggle",function(){
       if(d.open){
@@ -453,7 +465,20 @@ def main():
     f_origin = featured.get("origin") or {}
     f_label = (featured.get("name", "Avatar").upper()
                + (f" \u00b7 {f_origin['work'].upper()}" if f_origin.get("work") else ""))
-    page = (PAGE.replace("__FEATURED_VIDEO__", f_video)
+    featured_json = json.dumps([
+        {
+            "name": m.get("name", "Avatar"),
+            "label": (m.get("name", "Avatar").upper()
+                      + (f" \u00b7 {(m.get('origin') or {})['work'].upper()}"
+                         if (m.get("origin") or {}).get("work") else "")),
+            "video": (f"avatars/{m['_dir']}/{m['animated_avatar']}"
+                      if m.get("animated_avatar") else ""),
+            "image": f"avatars/{m['_dir']}/{m.get('image', 'avatar/avatar.webp')}",
+        }
+        for m in avatars if m.get("animated_avatar")
+    ], ensure_ascii=False)
+    page = (PAGE.replace("__FEATURED_JSON__", featured_json)
+            .replace("__FEATURED_VIDEO__", f_video)
             .replace("__FEATURED_IMAGE__", f_image)
             .replace("__FEATURED_LABEL__", f_label)
             .replace("__CARDS__", "\n".join(cards)))
