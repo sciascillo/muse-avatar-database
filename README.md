@@ -17,6 +17,7 @@ models: avatar image, animations and character scripts.*
 | Avatar | Da dove viene / Origin | Carattere / Character | Stato / Status |
 |---|---|---|---|
 | [💊 Tae](avatars/tae/) | **Persona 5 Royal** (videogioco) · Atlus / Sega — fan work | Dottoressa di clinica punk/gotica: calma, asciutta, ironica, premurosa sotto la superficie | Pronta / Ready |
+| [🫖 Constantia](avatars/constantia/) | **Last Origin** (videogioco) · SmartJoy / VALOFE — fan work | Maid da combattimento: dolce, sensibile, molto matura e devota al suo Padrone | Pronta / Ready |
 
 ## Come si usa un avatar / How to use an avatar
 

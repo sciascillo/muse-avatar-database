@@ -10,6 +10,10 @@ Questo kit è un **fan work non commerciale**, creato per passatempo.
 - Tae è ispirata a Tae Takemi di *Persona 5 Royal*. *Persona*, Tae Takemi e
   tutti i marchi e personaggi correlati appartengono ad Atlus / Sega.
   Questo progetto **non è affiliato, approvato o sponsorizzato** da Atlus o Sega.
+- Constantia è ispirata a Constantia S2 di *Last Origin*. *Last Origin*,
+  Constantia e tutti i marchi e personaggi correlati appartengono ai
+  rispettivi detentori dei diritti, inclusi SmartJoy e VALOFE. Questo
+  progetto **non è affiliato, approvato o sponsorizzato** da loro.
 - Le immagini degli avatar e le animazioni derivano da materiale di riferimento
   dei personaggi: **non sono rilasciate sotto licenza libera** e restano
   soggette ai diritti dei rispettivi proprietari. Se sei un detentore dei
@@ -34,6 +38,10 @@ This kit is a **non-commercial fan work**, made as a hobby.
 - Tae is inspired by Tae Takemi from *Persona 5 Royal*. *Persona*, Tae Takemi
   and all related marks and characters belong to Atlus / Sega. This project
   is **not affiliated with, endorsed or sponsored by** Atlus or Sega.
+- Constantia is inspired by Constantia S2 from *Last Origin*. *Last Origin*,
+  Constantia and all related marks and characters belong to their
+  respective rights holders, including SmartJoy and VALOFE. This project
+  is **not affiliated with, endorsed or sponsored** by them.
 - Avatar images and animations derive from character reference material:
   they are **not released under a free license** and remain subject to their
   owners' rights. Rights holders may request removal via an issue; it will
