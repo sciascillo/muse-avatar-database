@@ -1,0 +1,40 @@
+name: Aggiorna homepage database
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "avatars/**"
+      - "tools/build-homepage.py"
+      - ".github/workflows/update-homepage.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-homepage
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rigenera homepage, indice e pacchetti
+        run: python3 tools/build-homepage.py
+      - name: Committa le modifiche generate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html avatars.json downloads/
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da committare."
+          else
+            git commit -m "Homepage aggiornata automaticamente (nuovi avatar)"
+            git push
+          fi
