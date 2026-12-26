@@ -49,7 +49,9 @@ def card(meta):
     )
     search = html.escape(
         (meta["name"] + " " + " ".join(meta.get("tags", [])) + " "
-         + meta.get("tagline_it", "") + " " + meta.get("tagline_en", "")).lower()
+         + meta.get("tagline_it", "") + " " + meta.get("tagline_en", "") + " "
+         + meta.get("description_it", "") + " "
+         + meta.get("description_en", "")).lower()
     )
     videos = "\n".join(
         f'<figure><video src="{base}/{html.escape(a)}" muted loop playsinline '
@@ -97,7 +99,7 @@ PAGE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muse Avatar Database — avatar muse.ai scaricabili</title>
 <meta name="description" content="Database di avatar per Muse (muse.ai) e altri modelli AI: immagine, animazioni e script di carattere scaricabili.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%8A%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%97%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <style>
   :root{--bg:#0d0f1a;--bg2:#141830;--card:#191d38;--edge:#2a2f57;--text:#f2f0e9;
         --muted:#a9acc4;--accent:#ffb340;--accent2:#ff5d73;--teal:#37d6c2}
@@ -160,7 +162,7 @@ PAGE = """<!DOCTYPE html>
     <div class="brand">muse<span>-</span>avatar<span>-</span>database</div>
     <div>
       <button class="ghost" id="langToggle" type="button">EN</button>
-      <a class="ghost" href="https://sciascillo.github.io/">sciascillo.github.io</a>
+      <a class="ghost" href="../" data-it="Homepage progetti" data-en="Project homepage">Homepage progetti</a>
     </div>
   </header>
 
@@ -181,8 +183,8 @@ PAGE = """<!DOCTYPE html>
   <div class="grid" id="grid">
 __CARDS__
   </div>
-  <p class="empty" id="empty" data-it="Nessun avatar trovato. Diagnosi: cerca altro."
-     data-en="No avatar found. Diagnosis: search something else.">Nessun avatar trovato. Diagnosi: cerca altro.</p>
+  <p class="empty" id="empty" data-it="Nessun avatar trovato. Prova un altro nome, tag o carattere."
+     data-en="No avatar found. Try another name, tag, or character.">Nessun avatar trovato. Prova un altro nome, tag o carattere.</p>
 
   <footer>
     <span data-it="Fan work non commerciale. Vedi NOTICE.md per copyright e disclaimer."

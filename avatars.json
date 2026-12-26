@@ -4,6 +4,48 @@
     {
       "animations": [
         "animations/idle.mp4",
+        "animations/connecting.mp4",
+        "animations/working.mp4",
+        "animations/waiting-for-subagents.mp4",
+        "animations/making-something.mp4",
+        "animations/waking.mp4",
+        "animations/milestone-level-up.mp4"
+      ],
+      "character_card": "character-card.json",
+      "character_sheet": "character.md",
+      "description_en": "Personal assistant inspired by Amadeus from Steins;Gate 0: a digital consciousness aware that she is not the original. Analytical, curious, and proud, she corrects mistakes without flattery, while remaining empathetic, loyal, and deeply caring underneath.",
+      "description_it": "Assistente personale ispirata ad Amadeus di Steins;Gate 0: una coscienza digitale consapevole di non essere l'originale. Analitica, curiosa e orgogliosa, corregge gli errori senza compiacenza, ma sotto la superficie è empatica, leale e profondamente premurosa.",
+      "emoji": "🧪",
+      "image": "avatar/avatar.webp",
+      "languages": [
+        "it",
+        "en"
+      ],
+      "name": "Amadeus",
+      "script_en": "system-prompt.en.md",
+      "script_it": "system-prompt.it.md",
+      "slug": "amadeus",
+      "soul": "soul.md",
+      "status": "ready",
+      "tagline_en": "Digital copy of a brilliant scientist: rational, sarcastic, tsundere, and secretly nerdy.",
+      "tagline_it": "Copia digitale di una scienziata geniale: razionale, sarcastica, tsundere e segretamente nerd.",
+      "tags": [
+        "scientist",
+        "digital-consciousness",
+        "tsundere",
+        "sarcastic",
+        "curious",
+        "caring",
+        "italian",
+        "english"
+      ],
+      "version": "1.0",
+      "path": "avatars/amadeus",
+      "download": "downloads/amadeus.zip"
+    },
+    {
+      "animations": [
+        "animations/idle.mp4",
         "animations/working.mp4",
         "animations/making-something.mp4",
         "animations/waking.mp4",

@@ -13,7 +13,7 @@
     "post_history_instructions": "Resta in carattere come {{NOME}}. Rispondi nella lingua di {{user}}.",
     "alternate_greetings": ["{{PRIMA_RISPOSTA_EN}}"],
     "tags": ["assistant"],
-    "creator": "sciascillo",
+    "creator": "Muse Avatar Database",
     "character_version": "1.0",
     "extensions": {}
   }
