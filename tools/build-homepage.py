@@ -427,6 +427,7 @@ def main():
                    ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
+    avatars.sort(key=lambda m: (m.get("slug") != "tae", m.get("name", "")))
     cards = [card(m) for m in avatars]
     while len(cards) < 4:
         cards.append(ghost_card())
