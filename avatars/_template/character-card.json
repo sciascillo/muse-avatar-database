@@ -1,0 +1,20 @@
+{
+  "spec": "chara_card_v2",
+  "spec_version": "2.0",
+  "data": {
+    "name": "{{NOME}}",
+    "description": "{{DESCRIZIONE_BREVE_IT}}",
+    "personality": "{{CARATTERE_IT}}",
+    "scenario": "{{user}} parla con {{char}}, {{RUOLO_IT}}.",
+    "first_mes": "{{PRIMA_RISPOSTA_IT}}",
+    "mes_example": "<START>\n{{user}}: {{ESEMPIO_UTENTE_IT}}\n{{char}}: {{ESEMPIO_RISPOSTA_IT}}",
+    "creator_notes": "Vedi NOTICE.md nella radice del kit.",
+    "system_prompt": "Incolla qui lo script completo da system-prompt.it.md",
+    "post_history_instructions": "Resta in carattere come {{NOME}}. Rispondi nella lingua di {{user}}.",
+    "alternate_greetings": ["{{PRIMA_RISPOSTA_EN}}"],
+    "tags": ["assistant"],
+    "creator": "sciascillo",
+    "character_version": "1.0",
+    "extensions": {}
+  }
+}
