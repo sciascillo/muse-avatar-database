@@ -72,9 +72,7 @@ def card(meta):
     origin_en = origin_text(meta, "en")
     search = html.escape(
         (meta["name"] + " " + " ".join(meta.get("tags", [])) + " "
-         + meta.get("tagline_it", "") + " " + meta.get("tagline_en", "") + " "
-         + meta.get("description_it", "") + " "
-         + meta.get("description_en", "")
+         + meta.get("tagline_it", "") + " " + meta.get("tagline_en", "")
          + " " + origin_it + " " + origin_en).lower()
     )
     image = f"{base}/{html.escape(meta.get('image', 'avatar/avatar.webp'))}"
@@ -140,7 +138,8 @@ PAGE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muse Avatar Database — avatar muse.ai scaricabili</title>
 <meta name="description" content="Database di avatar per Muse (muse.ai) e altri modelli AI: avatar animati, origine del personaggio, animazioni e script di carattere scaricabili.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%97%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
 <style>
   :root{--bg:#f7f2e9;--bg2:#fdfaf4;--card:#ffffff;--ink:#211a13;--muted:#7a6f61;
         --line:#eadfce;--accent:#f06449;--accent-dark:#d94f35;--teal:#0f766e;
@@ -152,7 +151,8 @@ PAGE = """<!DOCTYPE html>
     linear-gradient(180deg,var(--bg2),var(--bg));color:var(--ink);min-height:100vh;line-height:1.55}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
   header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:16px;flex-wrap:wrap}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:800}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800}
+  .brand img{width:58px;height:58px;object-fit:cover;border-radius:16px}
   .brand .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
     background:linear-gradient(135deg,var(--accent),#ffb340);color:#fff;
     box-shadow:0 8px 20px rgba(240,100,73,.35)}
@@ -222,10 +222,10 @@ PAGE = """<!DOCTYPE html>
 <body>
 <div class="wrap">
   <header>
-    <div class="brand"><span class="dot">\u2726</span><span>muse-avatar-database<small>Pointless experimental GitHub</small></span></div>
+    <div class="brand"><img src="assets/logo-mdb.png" alt="MDB — muse.ai avatar database"><span>muse-avatar-database<small>Pointless experimental GitHub</small></span></div>
     <div>
       <button class="ghost" id="langToggle" type="button">EN</button>
-      <a class="ghost" href="../" data-it="Homepage progetti" data-en="Project homepage">Homepage progetti</a>
+      <a class="ghost" href="https://sciascillo.github.io/">sciascillo.github.io</a>
     </div>
   </header>
 
@@ -251,8 +251,8 @@ PAGE = """<!DOCTYPE html>
   <div class="grid" id="grid">
 __CARDS__
   </div>
-  <p class="empty" id="empty" data-it="Nessun avatar trovato. Prova un altro nome, tag o carattere."
-     data-en="No avatar found. Try another name, tag, or character.">Nessun avatar trovato. Prova un altro nome, tag o carattere.</p>
+  <p class="empty" id="empty" data-it="Nessun avatar trovato. Diagnosi: cerca altro."
+     data-en="No avatar found. Diagnosis: search something else.">Nessun avatar trovato. Diagnosi: cerca altro.</p>
 
   <footer>
     <span data-it="Fan work non commerciale. Vedi NOTICE.md per copyright e disclaimer."

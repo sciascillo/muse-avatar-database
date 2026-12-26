@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo-mdb.png" alt="MDB — muse.ai avatar database" width="300"></p>
+
 # 🗄️ Muse Avatar Database
 
 **Pointless experimental GitHub** — database di avatar per **Muse (muse.ai)** scaricabili:
@@ -14,7 +16,6 @@ models: avatar image, animations and character scripts.*
 
 | Avatar | Da dove viene / Origin | Carattere / Character | Stato / Status |
 |---|---|---|---|
-| [🧪 Amadeus](avatars/amadeus/) | **Steins;Gate 0** (visual novel / anime) · MAGES. / Nitroplus — fan work | Copia digitale di una scienziata geniale: razionale, sarcastica, tsundere e segretamente nerd | Pronta / Ready |
 | [💊 Tae](avatars/tae/) | **Persona 5 Royal** (videogioco) · Atlus / Sega — fan work | Dottoressa di clinica punk/gotica: calma, asciutta, ironica, premurosa sotto la superficie | Pronta / Ready |
 
 ## Come si usa un avatar / How to use an avatar
@@ -36,7 +37,7 @@ Ogni copia riparte da zero con la sua persona.
 ## Aggiungere un avatar / Adding an avatar
 
 ```bash
-python3 tools/new-avatar.py nome-avatar "Nome Visualizzato"
+python3 tools/new-avatar.py nome-avatar
 ```
 
 Crea `avatars/nome-avatar/` dai template in `avatars/_template/`: compila

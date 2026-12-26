@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muse Avatar Database — avatar muse.ai scaricabili</title>
 <meta name="description" content="Database di avatar per Muse (muse.ai) e altri modelli AI: avatar animati, origine del personaggio, animazioni e script di carattere scaricabili.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%97%84%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
 <style>
   :root{--bg:#f7f2e9;--bg2:#fdfaf4;--card:#ffffff;--ink:#211a13;--muted:#7a6f61;
         --line:#eadfce;--accent:#f06449;--accent-dark:#d94f35;--teal:#0f766e;
@@ -17,7 +18,8 @@
     linear-gradient(180deg,var(--bg2),var(--bg));color:var(--ink);min-height:100vh;line-height:1.55}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
   header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:16px;flex-wrap:wrap}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:800}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800}
+  .brand img{width:58px;height:58px;object-fit:cover;border-radius:16px}
   .brand .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
     background:linear-gradient(135deg,var(--accent),#ffb340);color:#fff;
     box-shadow:0 8px 20px rgba(240,100,73,.35)}
@@ -87,10 +89,10 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="brand"><span class="dot">✦</span><span>muse-avatar-database<small>Pointless experimental GitHub</small></span></div>
+    <div class="brand"><img src="assets/logo-mdb.png" alt="MDB — muse.ai avatar database"><span>muse-avatar-database<small>Pointless experimental GitHub</small></span></div>
     <div>
       <button class="ghost" id="langToggle" type="button">EN</button>
-      <a class="ghost" href="../" data-it="Homepage progetti" data-en="Project homepage">Homepage progetti</a>
+      <a class="ghost" href="https://sciascillo.github.io/">sciascillo.github.io</a>
     </div>
   </header>
 
@@ -109,47 +111,13 @@
              data-en-ph="Search an avatar… (name, origin, tag, character)" placeholder="Cerca un avatar… (nome, origine, tag, carattere)">
       <button type="button" data-it="Cerca" data-en="Search">Cerca</button>
     </div>
-    <p class="count"><span id="count">2</span>
+    <p class="count"><span id="count">1</span>
       <span data-it="avatar nel database" data-en="avatars in the database">avatar nel database</span></p>
   </section>
 
   <div class="grid" id="grid">
 
-    <article class="card" data-search="amadeus scientist digital-consciousness tsundere sarcastic curious caring italian english copia digitale di una scienziata geniale: razionale, sarcastica, tsundere e segretamente nerd. digital copy of a brilliant scientist: rational, sarcastic, tsundere, and secretly nerdy. assistente personale ispirata ad amadeus di steins;gate 0: una coscienza digitale consapevole di non essere l&#x27;originale. analitica, curiosa e orgogliosa, corregge gli errori senza compiacenza, ma sotto la superficie è empatica, leale e profondamente premurosa. personal assistant inspired by amadeus from steins;gate 0: a digital consciousness aware that she is not the original. analytical, curious, and proud, she corrects mistakes without flattery, while remaining empathetic, loyal, and deeply caring underneath. steins;gate 0 (visual novel / anime) · mages. / nitroplus — personaggio di amadeus / makise kurisu, fan work non commerciale steins;gate 0 (visual novel / anime) · mages. / nitroplus — amadeus / makise kurisu character, non-commercial fan work">
-      <div class="visual"><video class="avatar-animated" src="avatars/amadeus/animations/idle.mp4" poster="avatars/amadeus/avatar/avatar.webp" autoplay muted loop playsinline aria-label="Avatar animato Amadeus"></video><span class="animated-badge" data-it="▶ Animato" data-en="▶ Animated">▶ Animato</span></div>
-      <div class="card-body">
-        <div class="card-top">
-          <h3>🧪 Amadeus</h3>
-          <span class="status" data-it="Pronta" data-en="Ready">Pronta</span>
-        </div>
-        <p class="tagline" data-it="Copia digitale di una scienziata geniale: razionale, sarcastica, tsundere e segretamente nerd."
-           data-en="Digital copy of a brilliant scientist: rational, sarcastic, tsundere, and secretly nerdy.">Copia digitale di una scienziata geniale: razionale, sarcastica, tsundere e segretamente nerd.</p>
-        <p class="origin"><span class="origin-label" data-it="Da dove viene"
-           data-en="Origin">Da dove viene</span>
-          <span data-it="Steins;Gate 0 (visual novel / anime) · MAGES. / Nitroplus — Personaggio di Amadeus / Makise Kurisu, fan work non commerciale"
-                data-en="Steins;Gate 0 (visual novel / anime) · MAGES. / Nitroplus — Amadeus / Makise Kurisu character, non-commercial fan work">Steins;Gate 0 (visual novel / anime) · MAGES. / Nitroplus — Personaggio di Amadeus / Makise Kurisu, fan work non commerciale</span></p>
-        <div class="tags"><span class="tag">scientist</span> <span class="tag">digital-consciousness</span> <span class="tag">tsundere</span> <span class="tag">sarcastic</span> <span class="tag">curious</span> <span class="tag">caring</span> <span class="tag">italian</span> <span class="tag">english</span></div>
-        <p class="desc" data-it="Assistente personale ispirata ad Amadeus di Steins;Gate 0: una coscienza digitale consapevole di non essere l&#x27;originale. Analitica, curiosa e orgogliosa, corregge gli errori senza compiacenza, ma sotto la superficie è empatica, leale e profondamente premurosa."
-           data-en="Personal assistant inspired by Amadeus from Steins;Gate 0: a digital consciousness aware that she is not the original. Analytical, curious, and proud, she corrects mistakes without flattery, while remaining empathetic, loyal, and deeply caring underneath.">Assistente personale ispirata ad Amadeus di Steins;Gate 0: una coscienza digitale consapevole di non essere l&#x27;originale. Analitica, curiosa e orgogliosa, corregge gli errori senza compiacenza, ma sotto la superficie è empatica, leale e profondamente premurosa.</p>
-        <details><summary data-it="Animazioni (7)" data-en="Animations (7)">Animazioni (7)</summary><div class="videos"><figure><video src="avatars/amadeus/animations/idle.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>idle</figcaption></figure>
-<figure><video src="avatars/amadeus/animations/connecting.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>connecting</figcaption></figure>
-<figure><video src="avatars/amadeus/animations/working.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>working</figcaption></figure>
-<figure><video src="avatars/amadeus/animations/waiting-for-subagents.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>waiting-for-subagents</figcaption></figure>
-<figure><video src="avatars/amadeus/animations/making-something.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>making-something</figcaption></figure>
-<figure><video src="avatars/amadeus/animations/waking.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>waking</figcaption></figure>
-<figure><video src="avatars/amadeus/animations/milestone-level-up.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>milestone-level-up</figcaption></figure></div></details>
-        <div class="actions">
-          <a class="download" href="downloads/amadeus.zip" download
-             data-it="⬇ Scarica avatar" data-en="⬇ Download avatar">⬇ Scarica avatar</a>
-          <a href="avatars/amadeus/system-prompt.it.md">Script IT</a>
-          <a href="avatars/amadeus/system-prompt.en.md">Script EN</a>
-          <a href="avatars/amadeus/character-card.json"
-             data-it="Scheda" data-en="Card">Scheda</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card" data-search="tae doctor punk gothic ironic caring italian english dottoressa di clinica punk/gotica: calma, asciutta, ironica, premurosa sotto la superficie. punk/gothic clinic doctor: calm, dry, ironic, caring underneath. assistente personale con il carattere di una dottoressa di clinica di quartiere. diagnosi oneste, ironia inclusa nel prezzo: smaschera scuse e secondi fini, ma si prende cura davvero di salute, sonno e benessere di chi le parla. personal assistant with the character of a neighborhood clinic doctor. honest diagnoses, irony included in the price: calls out excuses and ulterior motives, while genuinely caring about your health, sleep and wellbeing. persona 5 royal (videogioco) · atlus / sega — personaggio di tae takemi, fan work non commerciale persona 5 royal (video game) · atlus / sega — tae takemi character, non-commercial fan work">
+    <article class="card" data-search="tae doctor punk gothic ironic caring italian english dottoressa di clinica punk/gotica: calma, asciutta, ironica, premurosa sotto la superficie. punk/gothic clinic doctor: calm, dry, ironic, caring underneath. persona 5 royal (videogioco) · atlus / sega — personaggio di tae takemi, fan work non commerciale persona 5 royal (video game) · atlus / sega — tae takemi character, non-commercial fan work">
       <div class="visual"><video class="avatar-animated" src="avatars/tae/animations/idle.mp4" poster="avatars/tae/avatar/avatar.webp" autoplay muted loop playsinline aria-label="Avatar animato Tae"></video><span class="animated-badge" data-it="▶ Animato" data-en="▶ Animated">▶ Animato</span></div>
       <div class="card-body">
         <div class="card-top">
@@ -181,8 +149,8 @@
       </div>
     </article>
   </div>
-  <p class="empty" id="empty" data-it="Nessun avatar trovato. Prova un altro nome, tag o carattere."
-     data-en="No avatar found. Try another name, tag, or character.">Nessun avatar trovato. Prova un altro nome, tag o carattere.</p>
+  <p class="empty" id="empty" data-it="Nessun avatar trovato. Diagnosi: cerca altro."
+     data-en="No avatar found. Diagnosis: search something else.">Nessun avatar trovato. Diagnosi: cerca altro.</p>
 
   <footer>
     <span data-it="Fan work non commerciale. Vedi NOTICE.md per copyright e disclaimer."
