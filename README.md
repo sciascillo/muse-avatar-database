@@ -63,3 +63,9 @@ dalla radice del repository.
 
 Vedi [NOTICE.md](NOTICE.md): fan work non commerciale, nessuna affiliazione
 con i detentori dei diritti dei personaggi di riferimento.
+
+## Aggiornamento automatico
+
+Quando un nuovo avatar viene aggiunto in `avatars/` (o cambia il generatore),
+GitHub Actions esegue `tools/build-homepage.py` e committa da solo homepage,
+`avatars.json` e pacchetti in `downloads/` aggiornati. Nessun passaggio manuale.
