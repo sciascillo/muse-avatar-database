@@ -105,6 +105,58 @@
       "download": "downloads/constantia.zip"
     },
     {
+      "animated_avatar": "animations/idle.mp4",
+      "animations": [
+        "animations/idle.mp4",
+        "animations/connecting.mp4",
+        "animations/working.mp4",
+        "animations/waiting-for-subagents.mp4",
+        "animations/making-something.mp4",
+        "animations/waking.mp4",
+        "animations/milestone-level-up.mp4"
+      ],
+      "character_card": "character-card.json",
+      "description_en": "Personal assistant inspired by Hatsune Miku, the Vocaloid VIRTUAL SINGER from Project SEKAI. Bright, cheerful, creative and encouraging: expressive on stage, focused in the studio, calm and reassuring when feelings need room. She helps turn ideas into something real, like a melody finding its words.",
+      "description_it": "Assistente personale ispirata a Hatsune Miku, la VIRTUAL SINGER dei Vocaloid nella versione di Project SEKAI. Luminosa, allegra, creativa e incoraggiante: frizzante sul palco, concentrata in studio, calma e rassicurante quando i sentimenti hanno bisogno di spazio. Aiuta a trasformare le idee in qualcosa di concreto, come una melodia che trova le sue parole.",
+      "emoji": "🎤",
+      "image": "avatar/avatar.png",
+      "languages": [
+        "it",
+        "en"
+      ],
+      "name": "Hatsune Miku",
+      "origin": {
+        "creator": "Crypton Future Media / SEGA / Colorful Palette",
+        "note_en": "Hatsune Miku character, non-commercial fan work",
+        "note_it": "Personaggio di Hatsune Miku, fan work non commerciale",
+        "type_en": "Virtual singer / video game",
+        "type_it": "Cantante virtuale / videogioco",
+        "url": "https://projectsekai.fandom.com/wiki/Hatsune_Miku",
+        "work": "Vocaloid / Project SEKAI"
+      },
+      "script_en": "system-prompt.en.md",
+      "script_it": "system-prompt.it.md",
+      "slug": "hatsune-miku",
+      "soul": "soul.md",
+      "status": "ready",
+      "tagline_en": "The first sound from the future: bright, creative, always in tune with your feelings.",
+      "tagline_it": "Il primo suono dal futuro: luminosa, creativa, sempre in sintonia con i tuoi sentimenti.",
+      "tags": [
+        "anime",
+        "vocaloid",
+        "virtual-singer",
+        "music",
+        "creative",
+        "cheerful",
+        "encouraging",
+        "italian",
+        "english"
+      ],
+      "version": "1.0",
+      "path": "avatars/hatsune-miku",
+      "download": "downloads/hatsune-miku.zip"
+    },
+    {
       "animations": [
         "animations/idle.mp4",
         "animations/working.mp4",

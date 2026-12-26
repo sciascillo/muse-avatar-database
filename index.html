@@ -285,6 +285,36 @@
                  data-it="Scheda" data-en="Card">Scheda</a></p>
           </div>
         </article>
+
+        <article class="card" data-search="hatsune miku anime vocaloid virtual-singer music creative cheerful encouraging italian english il primo suono dal futuro: luminosa, creativa, sempre in sintonia con i tuoi sentimenti. the first sound from the future: bright, creative, always in tune with your feelings. vocaloid / project sekai (cantante virtuale / videogioco) · crypton future media / sega / colorful palette — personaggio di hatsune miku, fan work non commerciale vocaloid / project sekai (virtual singer / video game) · crypton future media / sega / colorful palette — hatsune miku character, non-commercial fan work">
+          <div class="card-visual">
+            <video src="avatars/hatsune-miku/animations/idle.mp4" poster="avatars/hatsune-miku/avatar/avatar.png" autoplay muted loop playsinline aria-label="Avatar animato Hatsune Miku"></video><span class="animated-badge" data-it="▶ Animato" data-en="▶ Animated">▶ Animato</span>
+            <span class="style-tag anime">ANIME</span>
+            <span class="card-icons"><span>♡</span><span>◍</span></span>
+          </div>
+          <div class="card-body">
+            <div class="card-title"><h3>🎤 Hatsune Miku · v1.0</h3><span class="stars">★★★★★</span></div>
+            <p class="by" data-it="Il primo suono dal futuro: luminosa, creativa, sempre in sintonia con i tuoi sentimenti."
+               data-en="The first sound from the future: bright, creative, always in tune with your feelings.">Il primo suono dal futuro: luminosa, creativa, sempre in sintonia con i tuoi sentimenti.</p>
+            <p class="origin"><b data-it="Da dove viene" data-en="Origin">Da dove viene</b>
+              <span data-it="Vocaloid / Project SEKAI (cantante virtuale / videogioco) · Crypton Future Media / SEGA / Colorful Palette — Personaggio di Hatsune Miku, fan work non commerciale"
+                    data-en="Vocaloid / Project SEKAI (virtual singer / video game) · Crypton Future Media / SEGA / Colorful Palette — Hatsune Miku character, non-commercial fan work">Vocaloid / Project SEKAI (cantante virtuale / videogioco) · Crypton Future Media / SEGA / Colorful Palette — Personaggio di Hatsune Miku, fan work non commerciale</span></p>
+            <details><summary data-it="Animazioni (7)" data-en="Animations (7)">Animazioni (7)</summary><div class="videos"><figure><video src="avatars/hatsune-miku/animations/idle.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>idle</figcaption></figure>
+<figure><video src="avatars/hatsune-miku/animations/connecting.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>connecting</figcaption></figure>
+<figure><video src="avatars/hatsune-miku/animations/working.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>working</figcaption></figure>
+<figure><video src="avatars/hatsune-miku/animations/waiting-for-subagents.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>waiting-for-subagents</figcaption></figure>
+<figure><video src="avatars/hatsune-miku/animations/making-something.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>making-something</figcaption></figure>
+<figure><video src="avatars/hatsune-miku/animations/waking.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>waking</figcaption></figure>
+<figure><video src="avatars/hatsune-miku/animations/milestone-level-up.mp4" muted loop playsinline preload="metadata" controls></video><figcaption>milestone-level-up</figcaption></figure></div></details>
+            <a class="preview" href="downloads/hatsune-miku.zip" download
+               data-it="Gratis · Scarica avatar" data-en="Free · Download avatar">Gratis · Scarica avatar</a>
+            <p class="by" style="text-align:center">
+              <a href="avatars/hatsune-miku/system-prompt.it.md">Script IT</a> ·
+              <a href="avatars/hatsune-miku/system-prompt.en.md">Script EN</a> ·
+              <a href="avatars/hatsune-miku/character-card.json"
+                 data-it="Scheda" data-en="Card">Scheda</a></p>
+          </div>
+        </article>
       </div>
       <p class="empty" id="empty" data-it="Nessun avatar trovato. Diagnosi: cerca altro." data-en="No avatar found. Diagnosis: search something else.">Nessun avatar trovato. Diagnosi: cerca altro.</p>
 
@@ -330,7 +360,7 @@
   btn.addEventListener("click",function(){
     setLang(document.documentElement.lang==="it"?"en":"it");
   });
-  var featuredAvatars=[{"name": "Tae", "label": "TAE · PERSONA 5 ROYAL", "video": "avatars/tae/animations/idle.mp4", "image": "avatars/tae/avatar/avatar.webp"}, {"name": "Amadeus", "label": "AMADEUS · STEINS;GATE 0", "video": "avatars/amadeus/animations/idle.mp4", "image": "avatars/amadeus/avatar/avatar.webp"}, {"name": "Constantia", "label": "CONSTANTIA · LAST ORIGIN", "video": "avatars/constantia/animations/idle.mp4", "image": "avatars/constantia/avatar/avatar.png"}];
+  var featuredAvatars=[{"name": "Tae", "label": "TAE · PERSONA 5 ROYAL", "video": "avatars/tae/animations/idle.mp4", "image": "avatars/tae/avatar/avatar.webp"}, {"name": "Amadeus", "label": "AMADEUS · STEINS;GATE 0", "video": "avatars/amadeus/animations/idle.mp4", "image": "avatars/amadeus/avatar/avatar.webp"}, {"name": "Constantia", "label": "CONSTANTIA · LAST ORIGIN", "video": "avatars/constantia/animations/idle.mp4", "image": "avatars/constantia/avatar/avatar.png"}, {"name": "Hatsune Miku", "label": "HATSUNE MIKU · VOCALOID / PROJECT SEKAI", "video": "avatars/hatsune-miku/animations/idle.mp4", "image": "avatars/hatsune-miku/avatar/avatar.png"}];
   if(featuredAvatars.length>1){
     var pick=featuredAvatars[Math.floor(Math.random()*featuredAvatars.length)];
     var hero=document.getElementById("heroVideo");
