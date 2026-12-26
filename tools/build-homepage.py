@@ -252,6 +252,13 @@ PAGE = """<!DOCTYPE html>
   .preview{margin-top:7px;text-align:center;border:1px solid var(--line2);border-radius:9px;
     padding:11px;background:rgba(255,255,255,.035);font-weight:700;font-size:.92rem}
   .preview:hover{border-color:var(--cyan);color:var(--cyan)}
+  details{margin:4px 0 10px}
+  summary{cursor:pointer;color:#93c5fd;font-size:.86rem;font-weight:700}
+  .videos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+  .videos figure{margin:0}
+  .videos video{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block;background:#0b1224}
+  .videos figcaption{color:var(--muted);font-size:.68rem;text-align:center;margin-top:3px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .card.ghost{border-style:dashed;display:flex;flex-direction:column}
   .ghost-visual{aspect-ratio:1/.92;display:grid;place-items:center;color:#415273;font-size:3rem;
     background:radial-gradient(300px 200px at 50% 40%,rgba(103,232,249,.07),transparent 70%)}
@@ -380,6 +387,15 @@ __CARDS__
   btn.addEventListener("click",function(){
     setLang(document.documentElement.lang==="it"?"en":"it");
   });
+  document.querySelectorAll("details").forEach(function(d){
+    d.addEventListener("toggle",function(){
+      if(d.open){
+        document.querySelectorAll("details[open]").forEach(function(o){
+          if(o!==d) o.open=false;
+        });
+      }
+    });
+  });
   var input=document.getElementById("search"),
       cards=[].slice.call(document.querySelectorAll(".card")),
       chips=[].slice.call(document.querySelectorAll(".chip")),
@@ -429,8 +445,6 @@ def main():
     )
     avatars.sort(key=lambda m: (m.get("slug") != "tae", m.get("name", "")))
     cards = [card(m) for m in avatars]
-    while len(cards) < 4:
-        cards.append(ghost_card())
     featured = avatars[0] if avatars else {}
     f_base = f"avatars/{featured.get('_dir', '')}"
     f_video = (f"{f_base}/{featured.get('animated_avatar', '')}"

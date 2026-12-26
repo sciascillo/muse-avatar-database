@@ -108,6 +108,13 @@
   .preview{margin-top:7px;text-align:center;border:1px solid var(--line2);border-radius:9px;
     padding:11px;background:rgba(255,255,255,.035);font-weight:700;font-size:.92rem}
   .preview:hover{border-color:var(--cyan);color:var(--cyan)}
+  details{margin:4px 0 10px}
+  summary{cursor:pointer;color:#93c5fd;font-size:.86rem;font-weight:700}
+  .videos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+  .videos figure{margin:0}
+  .videos video{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block;background:#0b1224}
+  .videos figcaption{color:var(--muted);font-size:.68rem;text-align:center;margin-top:3px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .card.ghost{border-style:dashed;display:flex;flex-direction:column}
   .ghost-visual{aspect-ratio:1/.92;display:grid;place-items:center;color:#415273;font-size:3rem;
     background:radial-gradient(300px 200px at 50% 40%,rgba(103,232,249,.07),transparent 70%)}
@@ -248,34 +255,6 @@
                  data-it="Scheda" data-en="Card">Scheda</a></p>
           </div>
         </article>
-
-        <article class="card ghost" data-search="slot libero nuovo avatar">
-          <div class="ghost-visual">＋</div>
-          <div class="card-body">
-            <div class="card-title"><h3 data-it="Slot libero" data-en="Open slot">Slot libero</h3><span class="stars">☆☆☆☆☆</span></div>
-            <p class="by" data-it="Il prossimo avatar del database va qui"
-               data-en="The next database avatar goes here">Il prossimo avatar del database va qui</p>
-            <p class="origin"><b data-it="Da dove viene" data-en="Origin">Da dove viene</b>
-              <span data-it="Da dichiarare: contenuto/gioco e creatore"
-                    data-en="To declare: content/game and creator">Da dichiarare: contenuto/gioco e creatore</span></p>
-            <a class="preview" href="avatars/_template/"
-               data-it="Aggiungi avatar" data-en="Add avatar">Aggiungi avatar</a>
-          </div>
-        </article>
-
-        <article class="card ghost" data-search="slot libero nuovo avatar">
-          <div class="ghost-visual">＋</div>
-          <div class="card-body">
-            <div class="card-title"><h3 data-it="Slot libero" data-en="Open slot">Slot libero</h3><span class="stars">☆☆☆☆☆</span></div>
-            <p class="by" data-it="Il prossimo avatar del database va qui"
-               data-en="The next database avatar goes here">Il prossimo avatar del database va qui</p>
-            <p class="origin"><b data-it="Da dove viene" data-en="Origin">Da dove viene</b>
-              <span data-it="Da dichiarare: contenuto/gioco e creatore"
-                    data-en="To declare: content/game and creator">Da dichiarare: contenuto/gioco e creatore</span></p>
-            <a class="preview" href="avatars/_template/"
-               data-it="Aggiungi avatar" data-en="Add avatar">Aggiungi avatar</a>
-          </div>
-        </article>
       </div>
       <p class="empty" id="empty" data-it="Nessun avatar trovato. Diagnosi: cerca altro." data-en="No avatar found. Diagnosis: search something else.">Nessun avatar trovato. Diagnosi: cerca altro.</p>
 
@@ -320,6 +299,15 @@
   if(saved==="en"||saved==="it") setLang(saved);
   btn.addEventListener("click",function(){
     setLang(document.documentElement.lang==="it"?"en":"it");
+  });
+  document.querySelectorAll("details").forEach(function(d){
+    d.addEventListener("toggle",function(){
+      if(d.open){
+        document.querySelectorAll("details[open]").forEach(function(o){
+          if(o!==d) o.open=false;
+        });
+      }
+    });
   });
   var input=document.getElementById("search"),
       cards=[].slice.call(document.querySelectorAll(".card")),
