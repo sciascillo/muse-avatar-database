@@ -45,7 +45,7 @@ def main() -> int:
     print(f"  1. avatars/{slug}/system-prompt.it.md e system-prompt.en.md")
     print(f"  2. avatars/{slug}/character.md, soul.md, character-card.json")
     print(f"  3. avatar in avatars/{slug}/avatar/, animazioni in avatars/{slug}/animations/")
-    print(f"  4. Compila avatars/{slug}/avatar.json (descrizioni, tag, animazioni)")
+    print(f"  4. Compila avatars/{slug}/avatar.json (descrizioni, tag, animazioni, origine del personaggio)")
     print("  5. Rigenera la homepage: python3 tools/build-homepage.py")
     print("  6. Aggiungi una riga alla tabella avatar nel README.md principale")
     if placeholders:

@@ -1,1 +1,34 @@
-{"animations":[],"character_card":"character-card.json","description_en":"{{CARATTERE_EN}}","description_it":"{{CARATTERE_IT}}","emoji":"✨","image":"avatar/avatar.webp","languages":["it","en"],"name":"{{NOME}}","script_en":"system-prompt.en.md","script_it":"system-prompt.it.md","slug":"nome-avatar","soul":"soul.md","status":"ready","tagline_en":"{{DESCRIZIONE_BREVE_EN}}","tagline_it":"{{DESCRIZIONE_BREVE_IT}}","tags":["assistant"],"version":"1.0"}
+{
+  "animations": [],
+  "character_card": "character-card.json",
+  "description_en": "{{CARATTERE_EN}}",
+  "description_it": "{{CARATTERE_IT}}",
+  "emoji": "✨",
+  "image": "avatar/avatar.webp",
+  "languages": [
+    "it",
+    "en"
+  ],
+  "name": "{{NOME}}",
+  "script_en": "system-prompt.en.md",
+  "script_it": "system-prompt.it.md",
+  "slug": "nome-avatar",
+  "soul": "soul.md",
+  "status": "ready",
+  "tagline_en": "{{DESCRIZIONE_BREVE_EN}}",
+  "tagline_it": "{{DESCRIZIONE_BREVE_IT}}",
+  "tags": [
+    "assistant"
+  ],
+  "version": "1.0",
+  "origin": {
+    "type_it": "{{TIPO_ORIGINE_IT}}",
+    "type_en": "{{TIPO_ORIGINE_EN}}",
+    "work": "{{OPERA_ORIGINE}}",
+    "creator": "{{CREATORE_ORIGINE}}",
+    "note_it": "{{NOTA_ORIGINE_IT}}",
+    "note_en": "{{NOTA_ORIGINE_EN}}",
+    "url": ""
+  },
+  "animated_avatar": "animations/idle.mp4"
+}

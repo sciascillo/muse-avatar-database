@@ -12,10 +12,9 @@ models: avatar image, animations and character scripts.*
 
 ## Avatar nel database / Avatars in the database
 
-| Avatar | Carattere / Character | Stato / Status |
-|---|---|---|
-| [🧪 Amadeus](avatars/amadeus/) | Copia digitale di una scienziata geniale: razionale, sarcastica, tsundere e segretamente nerd | Pronta / Ready |
-| [💊 Tae](avatars/tae/) | Dottoressa di clinica punk/gotica: calma, asciutta, ironica, premurosa sotto la superficie | Pronta / Ready |
+| Avatar | Da dove viene / Origin | Carattere / Character | Stato / Status |
+|---|---|---|---|
+| [💊 Tae](avatars/tae/) | **Persona 5 Royal** (videogioco) · Atlus / Sega — fan work | Dottoressa di clinica punk/gotica: calma, asciutta, ironica, premurosa sotto la superficie | Pronta / Ready |
 
 ## Come si usa un avatar / How to use an avatar
 
@@ -36,11 +35,12 @@ Ogni copia riparte da zero con la sua persona.
 ## Aggiungere un avatar / Adding an avatar
 
 ```bash
-python3 tools/new-avatar.py nome-avatar "Nome Visualizzato"
+python3 tools/new-avatar.py nome-avatar
 ```
 
 Crea `avatars/nome-avatar/` dai template in `avatars/_template/`: compila
-script, scheda, `avatar.json` e file avatar, poi rigenera la homepage:
+script, scheda, `avatar.json` (inclusa l'origine del personaggio: contenuto/gioco,
+creatore ed eventuale nota fan work) e file avatar, poi rigenera la homepage:
 
 ```bash
 python3 tools/build-homepage.py
@@ -51,7 +51,8 @@ anche una riga alla tabella qui sopra.
 
 ## Homepage
 
-`index.html` è la homepage del database: galleria con ricerca, anteprime
+`index.html` è la homepage del database, in stile Muse: galleria con ricerca,
+avatar principale animato su ogni scheda, origine del personaggio, anteprime
 delle animazioni e download di ogni avatar. Su GitHub Pages sarà servita
 dalla radice del repository.
 
