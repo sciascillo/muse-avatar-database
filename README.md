@@ -53,9 +53,10 @@ anche una riga alla tabella qui sopra.
 
 ## Homepage
 
-`index.html` è la homepage del database, in stile Muse: galleria con ricerca,
-avatar principale animato su ogni scheda, origine del personaggio, anteprime
-delle animazioni e download di ogni avatar. Su GitHub Pages sarà servita
+`index.html` è la homepage del database, in stile marketplace scuro: sidebar,
+hero con avatar in evidenza animato, ricerca e filtri, schede con avatar
+animato, origine del personaggio, anteprime delle animazioni e download
+gratuito di ogni avatar. In basso, avviso fan-made/gratuito/AI/rimozione. Su GitHub Pages sarà servita
 dalla radice del repository.
 
 ## Copyright
