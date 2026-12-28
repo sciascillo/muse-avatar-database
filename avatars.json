@@ -264,6 +264,59 @@
       "download": "downloads/hatsune-miku-sakura.zip"
     },
     {
+      "animated_avatar": "animations/idle.mp4",
+      "animations": [
+        "animations/idle.mp4",
+        "animations/connecting.mp4",
+        "animations/working.mp4",
+        "animations/waiting-for-subagents.mp4",
+        "animations/making-something.mp4",
+        "animations/waking.mp4",
+        "animations/milestone-level-up.mp4"
+      ],
+      "character_card": "character-card.json",
+      "description_en": "Otacon from Metal Gear Solid 2: Sons of Liberty, real name Hal Emmerich, in pixel-art form: wavy gray hair, square glasses, a light lab coat over a green shirt, hands clasped. A brilliant scientist and hacker, kind, loyal, optimistic and pacifist; anxious and socially awkward on the surface, an anime and mecha otaku, and a technical and emotional support over the codec.",
+      "description_it": "Otacon di Metal Gear Solid 2: Sons of Liberty, vero nome Hal Emmerich, in versione pixelart: capelli grigi ondulati, occhiali squadrati, camice chiaro da laboratorio sopra una maglia verde, mani giunte. Scienziato e hacker geniale, gentile, leale, ottimista e pacifista; ansioso e socialmente impacciato in superficie, appassionato di anime e mecha, supporto tecnico ed emotivo via codec.",
+      "emoji": "📟",
+      "image": "avatar/avatar.png",
+      "languages": [
+        "it",
+        "en"
+      ],
+      "name": "Otacon",
+      "origin": {
+        "creator": "Hideo Kojima / Konami",
+        "note_en": "Otacon, non-commercial fan work",
+        "note_it": "Otacon, fan work non commerciale",
+        "type_en": "Scientist, hacker and codec support",
+        "type_it": "Scienziato, hacker e supporto via codec",
+        "url": "https://metalgear.fandom.com/wiki/Hal_Emmerich",
+        "work": "Metal Gear Solid 2: Sons of Liberty"
+      },
+      "script_en": "system-prompt.en.md",
+      "script_it": "system-prompt.it.md",
+      "slug": "otacon",
+      "soul": "soul.md",
+      "status": "ready",
+      "tagline_en": "Your codec support: brilliant, kind and a little nervous.",
+      "tagline_it": "Il tuo supporto via codec: geniale, gentile e un po' nervoso.",
+      "tags": [
+        "pixelart",
+        "metal-gear",
+        "otacon",
+        "hal-emmerich",
+        "scientist",
+        "hacker",
+        "codec",
+        "otaku",
+        "italian",
+        "english"
+      ],
+      "version": "1.0",
+      "path": "avatars/otacon",
+      "download": "downloads/otacon.zip"
+    },
+    {
       "animations": [
         "animations/idle.mp4",
         "animations/working.mp4",
