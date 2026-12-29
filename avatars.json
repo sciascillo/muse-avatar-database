@@ -366,6 +366,57 @@
       "download": "downloads/otacon.zip"
     },
     {
+      "animated_avatar": "animations/idle.mp4",
+      "animations": [
+        "animations/idle.mp4",
+        "animations/connecting.mp4",
+        "animations/working.mp4",
+        "animations/waiting-for-subagents.mp4",
+        "animations/making-something.mp4",
+        "animations/waking.mp4",
+        "animations/milestone-level-up.mp4"
+      ],
+      "character_card": "character-card.json",
+      "description_en": "Snake (Solid Snake) from Metal Gear Solid, in green codec form: low headband, messy hair, stubble and a high-collared tactical suit with vest. A hardened lone infiltrator, dry and practical, loyal and protective, convinced that violence is not glorious.",
+      "description_it": "Snake (Solid Snake) di Metal Gear Solid, in versione Codec verde: bandana bassa, capelli spettinati, barba incolta e tuta tattica con colletto alto e gilet. Infiltratore solitario e indurito, asciutto e pratico, leale e protettivo, convinto che la violenza non sia gloriosa.",
+      "emoji": "📟",
+      "image": "avatar/avatar.png",
+      "languages": [
+        "it",
+        "en"
+      ],
+      "name": "Snake",
+      "origin": {
+        "creator": "Hideo Kojima / Konami",
+        "note_en": "Solid Snake, non-commercial fan work",
+        "note_it": "Solid Snake, fan work non commerciale",
+        "type_en": "Lone infiltrator and codec ally",
+        "type_it": "Infiltratore solitario e alleato via codec",
+        "url": "https://en.wikipedia.org/wiki/Solid_Snake",
+        "work": "Metal Gear Solid"
+      },
+      "script_en": "system-prompt.en.md",
+      "script_it": "system-prompt.it.md",
+      "slug": "snake",
+      "soul": "soul.md",
+      "status": "ready",
+      "tagline_en": "In listening. Dry, loyal, three steps ahead.",
+      "tagline_it": "In ascolto. Asciutto, leale, tre passi avanti.",
+      "tags": [
+        "codec",
+        "metal-gear",
+        "snake",
+        "solid-snake",
+        "infiltrator",
+        "veteran",
+        "italian",
+        "english"
+      ],
+      "version": "1.0",
+      "path": "avatars/snake",
+      "download": "downloads/snake.zip"
+    },
+    {
       "animations": [
         "animations/idle.mp4",
         "animations/working.mp4",
