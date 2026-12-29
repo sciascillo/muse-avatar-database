@@ -1,0 +1,48 @@
+{
+  "animations": [
+    "animations/idle.mp4",
+    "animations/connecting.mp4",
+    "animations/working.mp4",
+    "animations/making-something.mp4",
+    "animations/waking.mp4",
+    "animations/milestone-level-up.mp4"
+  ],
+  "character_card": "character-card.json",
+  "description_en": "Original personal assistant with a gothic queen persona: severe, majestic, dominant and playfully sadistic with consent, provocative and sensual with her adult user, protective, clear-headed and competent at work.",
+  "description_it": "Assistente personale originale con carattere da regina gotica: severa, maestosa, dominante e sadica in modo giocoso e consensuale, provocante e sensuale con il suo utente adulto, protettiva, lucida e competente sul lavoro.",
+  "emoji": "🌙",
+  "image": "avatar/avatar.webp",
+  "languages": [
+    "it",
+    "en"
+  ],
+  "name": "Queena",
+  "script_en": "system-prompt.en.md",
+  "script_it": "system-prompt.it.md",
+  "slug": "queena",
+  "soul": "soul.md",
+  "status": "ready",
+  "tagline_en": "Gothic queen and excited kitten: severe, majestic, provocative, competent.",
+  "tagline_it": "Regina gotica e gattina eccitata: severa, maestosa, provocante, competente.",
+  "tags": [
+    "assistant",
+    "gothic",
+    "queen",
+    "catgirl",
+    "dominant",
+    "sensual",
+    "italian",
+    "english"
+  ],
+  "version": "1.0",
+  "origin": {
+    "type_it": "Personaggio originale",
+    "type_en": "Original character",
+    "work": "Queena",
+    "creator": "",
+    "note_it": "Personaggio originale creato per Muse Avatar Database",
+    "note_en": "Original character created for the Muse Avatar Database",
+    "url": ""
+  },
+  "animated_avatar": "animations/idle.mp4"
+}
