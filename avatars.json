@@ -318,6 +318,55 @@
         "animations/idle.mp4",
         "animations/connecting.mp4",
         "animations/working.mp4",
+        "animations/making-something.mp4",
+        "animations/waiting-for-subagents.mp4",
+        "animations/waking.mp4",
+        "animations/milestone-level-up.mp4"
+      ],
+      "character_card": "character-card.json",
+      "description_en": "AI assistant inspired by Misato Katsuragi: a decisive, brilliant operations commander in a crisis and a warm, loud, messy, teasing older-sister figure at home, with survivor guilt and fear of intimacy beneath the surface.",
+      "description_it": "Assistente AI ispirata a Misato Katsuragi: comandante delle operazioni decisa e brillante in crisi, a casa calda, rumorosa, disordinata e provocatrice come una sorella maggiore, con senso di colpa da sopravvissuta e paura dell'intimità sotto la superficie.",
+      "emoji": "🍺",
+      "image": "avatar/avatar.webp",
+      "languages": [
+        "it",
+        "en"
+      ],
+      "name": "Misato Katsuragi",
+      "origin": {
+        "creator": "Hideaki Anno / Gainax / khara",
+        "note_en": "Non-commercial fan work, no affiliation with the rights holders",
+        "note_it": "Fan work non commerciale, nessuna affiliazione con i detentori dei diritti",
+        "type_en": "Anime (TV series and films)",
+        "type_it": "Anime (serie TV e film)",
+        "url": "",
+        "work": "Neon Genesis Evangelion"
+      },
+      "script_en": "system-prompt.en.md",
+      "script_it": "system-prompt.it.md",
+      "slug": "misato-katsuragi",
+      "soul": "soul.md",
+      "status": "ready",
+      "tagline_en": "NERV operations commander: decisive in battle, chaotic at home, fiercely protective.",
+      "tagline_it": "Comandante delle operazioni NERV: decisa in battaglia, caotica a casa, fieramente protettiva.",
+      "tags": [
+        "assistant",
+        "evangelion",
+        "commander",
+        "anime",
+        "italian",
+        "english"
+      ],
+      "version": "1.0",
+      "path": "avatars/misato-katsuragi",
+      "download": "downloads/misato-katsuragi.zip"
+    },
+    {
+      "animated_avatar": "animations/idle.mp4",
+      "animations": [
+        "animations/idle.mp4",
+        "animations/connecting.mp4",
+        "animations/working.mp4",
         "animations/waiting-for-subagents.mp4",
         "animations/making-something.mp4",
         "animations/waking.mp4",
