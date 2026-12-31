@@ -365,7 +365,7 @@ __CARDS__
         <span><a href="avatars.json">avatars.json</a> ·
               <a href="NOTICE.md">NOTICE</a> ·
               <a href="https://github.com/sciascillo/muse-avatar-database">GitHub</a></span>
-      </footer>
+      <span><a href="https://buymeacoffee.com/sciascillo" target="_blank" rel="noopener" style="display:inline-block;padding:8px 14px;background:linear-gradient(90deg,#67e8f9,#c4b5fd);color:#071018;font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:700;border:1px solid #67e8f9;border-radius:9px;box-shadow:0 4px 18px rgba(103,232,249,.18);text-decoration:none">🥟 Buy me a Panzerotto</a></span></footer>
     </div>
   </main>
 </div>

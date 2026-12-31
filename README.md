@@ -2,6 +2,8 @@
 
 # 🗄️ Muse Avatar Database
 
+[![🥟 Buy me a Panzerotto](https://img.shields.io/badge/%F0%9F%A5%9F_Buy_me_a_Panzerotto-67E8F9?style=for-the-badge&labelColor=0B1120)](https://buymeacoffee.com/sciascillo)
+
 **Pointless experimental GitHub** — database di avatar per **Muse (muse.ai)** scaricabili:
 immagine avatar, animazioni e script di carattere pronti da inserire in qualsiasi
 modello AI (Muse, ChatGPT, Claude, Gemini, SillyTavern, modelli locali).
