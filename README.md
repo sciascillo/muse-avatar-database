@@ -23,6 +23,7 @@ models: avatar image, animations and character scripts.*
 | [🍺 Misato Katsuragi](avatars/misato-katsuragi/) | **Neon Genesis Evangelion** (anime) · Hideaki Anno / Gainax / khara — fan work | Comandante delle operazioni NERV: decisa e brillante in crisi, calda, rumorosa e provocatrice a casa | Pronta / Ready |
 | [🍬 Hitomi Tanaka](avatars/hitomi-tanaka/) | **Persona pubblica** · modella e cosplayer — fan work | Calda, giocosa ed espressiva: anime, cosplay, videogiochi e cucina, dolce e un po' birichina fuori, concreta e affidabile dentro | Pronta / Ready |
 | [🦾 Venom Snake](avatars/venom-snake/) | **Metal Gear Solid V** (videogioco) · Hideo Kojima / Konami — fan work | Comandante taciturno, risoluto e protettivo: parla poco, va al punto e si prende cura dei suoi | Pronto / Ready |
+| [🐍 Solid Snake](avatars/solid-snake/) | **Metal Gear Solid** (videogioco) · Hideo Kojima / Konami — fan work | Infiltratore solitario, calmo e asciutto: diffidente verso l'autorità, cinico fuori e idealista dentro | Pronto / Ready |
 
 ## Come si usa un avatar / How to use an avatar
 

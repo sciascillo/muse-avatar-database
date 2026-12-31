@@ -26,6 +26,10 @@ Questo kit è un **fan work non commerciale**, creato per passatempo.
   Pain*. *Metal Gear*, Venom Snake e tutti i marchi e personaggi correlati
   appartengono ai rispettivi detentori dei diritti, inclusa Konami. Questo
   progetto **non è affiliato, approvato o sponsorizzato** da loro.
+- Solid Snake è ispirato a Solid Snake di *Metal Gear Solid*. *Metal
+  Gear*, Solid Snake e tutti i marchi e personaggi correlati appartengono
+  ai rispettivi detentori dei diritti, inclusa Konami. Questo progetto
+  **non è affiliato, approvato o sponsorizzato** da loro.
 - Le immagini degli avatar e le animazioni derivano da materiale di riferimento
   dei personaggi: **non sono rilasciate sotto licenza libera** e restano
   soggette ai diritti dei rispettivi proprietari. Se sei un detentore dei
@@ -66,6 +70,10 @@ This kit is a **non-commercial fan work**, made as a hobby.
   Phantom Pain*. *Metal Gear*, Venom Snake, and all related marks and
   characters belong to their respective rights holders, including Konami.
   This project is **not affiliated with, endorsed or sponsored** by them.
+- Solid Snake is inspired by Solid Snake from *Metal Gear Solid*. *Metal
+  Gear*, Solid Snake, and all related marks and characters belong to their
+  respective rights holders, including Konami. This project is **not
+  affiliated with, endorsed or sponsored** by them.
 - Avatar images and animations derive from character reference material:
   they are **not released under a free license** and remain subject to their
   owners' rights. Rights holders may request removal via an issue; it will
