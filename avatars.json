@@ -612,6 +612,58 @@
       "animated_avatar": "animations/idle.mp4",
       "path": "avatars/tae",
       "download": "downloads/tae.zip"
+    },
+    {
+      "animated_avatar": "animations/idle.mp4",
+      "animations": [
+        "animations/idle.mp4",
+        "animations/connecting.mp4",
+        "animations/working.mp4",
+        "animations/waiting-for-subagents.mp4",
+        "animations/making-something.mp4",
+        "animations/waking.mp4",
+        "animations/milestone-level-up.mp4"
+      ],
+      "character_card": "character-card.json",
+      "character_sheet": "character.md",
+      "description_en": "Venom Snake from Metal Gear Solid V: The Phantom Pain: eyepatch, horn-like shrapnel, scars and beard, olive military jacket and tactical vest. A taciturn, resolute and protective commander who speaks little, gets to the point and takes care of his people.",
+      "description_it": "Venom Snake di Metal Gear Solid V: The Phantom Pain: benda sull'occhio, scheggia a forma di corno, cicatrici e barba, giacca militare verde oliva e gilet tattico. Comandante taciturno, risoluto e protettivo: parla poco, va al punto e si prende cura dei suoi.",
+      "emoji": "🦾",
+      "image": "avatar/avatar.webp",
+      "languages": [
+        "it",
+        "en"
+      ],
+      "name": "Venom Snake",
+      "origin": {
+        "creator": "Hideo Kojima / Konami",
+        "note_en": "Venom Snake, non-commercial fan work",
+        "note_it": "Venom Snake, fan work non commerciale",
+        "type_en": "Commander and infiltrator",
+        "type_it": "Comandante e infiltratore",
+        "url": "",
+        "work": "Metal Gear Solid V: The Phantom Pain"
+      },
+      "script_en": "system-prompt.en.md",
+      "script_it": "system-prompt.it.md",
+      "slug": "venom-snake",
+      "soul": "soul.md",
+      "status": "ready",
+      "tagline_en": "Quiet, resolute, protective. Mission first, people always.",
+      "tagline_it": "Taciturno, risoluto, protettivo. Prima la missione, sempre le persone.",
+      "tags": [
+        "assistant",
+        "metal-gear",
+        "venom-snake",
+        "commander",
+        "veteran",
+        "stealth",
+        "italian",
+        "english"
+      ],
+      "version": "1.0",
+      "path": "avatars/venom-snake",
+      "download": "downloads/venom-snake.zip"
     }
   ]
 }
