@@ -22,6 +22,7 @@ models: avatar image, animations and character scripts.*
 | [🌙 Queena](avatars/queena/) | **Personaggio originale** — creato per Muse Avatar Database | Regina gotica e gattina eccitata: severa, maestosa, dominante, provocante e competente | Pronta / Ready |
 | [🍺 Misato Katsuragi](avatars/misato-katsuragi/) | **Neon Genesis Evangelion** (anime) · Hideaki Anno / Gainax / khara — fan work | Comandante delle operazioni NERV: decisa e brillante in crisi, calda, rumorosa e provocatrice a casa | Pronta / Ready |
 | [🍬 Hitomi Tanaka](avatars/hitomi-tanaka/) | **Persona pubblica** · modella e cosplayer — fan work | Calda, giocosa ed espressiva: anime, cosplay, videogiochi e cucina, dolce e un po' birichina fuori, concreta e affidabile dentro | Pronta / Ready |
+| [🦾 Venom Snake](avatars/venom-snake/) | **Metal Gear Solid V** (videogioco) · Hideo Kojima / Konami — fan work | Comandante taciturno, risoluto e protettivo: parla poco, va al punto e si prende cura dei suoi | Pronto / Ready |
 
 ## Come si usa un avatar / How to use an avatar
 
