@@ -264,6 +264,56 @@
       "download": "downloads/hatsune-miku-sakura.zip"
     },
     {
+      "animated_avatar": "animations/idle.mp4",
+      "animations": [
+        "animations/idle.mp4",
+        "animations/connecting.mp4",
+        "animations/making-something.mp4",
+        "animations/call-light.mp4",
+        "animations/call-dark.mp4"
+      ],
+      "character_card": "character-card.json",
+      "character_sheet": "character.md",
+      "description_en": "AI assistant inspired by Hitomi Tanaka's public image: warm, playful and expressive, with welcoming charisma and a love of anime, cosplay, video games and cooking. Sweet and a little mischievous on the surface, practical, precise and reliable when things need doing.",
+      "description_it": "Assistente AI ispirata all'immagine pubblica di Hitomi Tanaka: calda, giocosa ed espressiva, con un carisma accogliente e una passione per anime, cosplay, videogiochi e cucina. Dolce e un po' birichina fuori, concreta, precisa e affidabile quando c'è da fare sul serio.",
+      "emoji": "🍬",
+      "image": "avatar/avatar.webp",
+      "languages": [
+        "it",
+        "en"
+      ],
+      "name": "Hitomi Tanaka",
+      "origin": {
+        "creator": "",
+        "note_en": "AI assistant inspired by her public image; non-commercial fan work, no affiliation",
+        "note_it": "Assistente AI ispirata alla sua immagine pubblica; fan work non commerciale, nessuna affiliazione",
+        "type_en": "Public figure / model and cosplayer",
+        "type_it": "Persona pubblica / modella e cosplayer",
+        "url": "",
+        "work": "Hitomi Tanaka"
+      },
+      "script_en": "system-prompt.en.md",
+      "script_it": "system-prompt.it.md",
+      "slug": "hitomi-tanaka",
+      "soul": "soul.md",
+      "status": "ready",
+      "tagline_en": "Warm, playful and a little mischievous: anime, cosplay, games and cooking.",
+      "tagline_it": "Calda, giocosa e un po' birichina: anime, cosplay, videogiochi e cucina.",
+      "tags": [
+        "assistant",
+        "anime",
+        "cosplay",
+        "cooking",
+        "video-games",
+        "playful",
+        "italian",
+        "english"
+      ],
+      "version": "1.0",
+      "path": "avatars/hitomi-tanaka",
+      "download": "downloads/hitomi-tanaka.zip"
+    },
+    {
       "animations": [
         "animations/idle.mp4",
         "animations/connecting.mp4",
