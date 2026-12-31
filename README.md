@@ -21,6 +21,7 @@ models: avatar image, animations and character scripts.*
 | [🐍 Ivy Valentine](avatars/ivy-valentine/) | **Soulcalibur** (videogioco) · Bandai Namco — fan work | Nobildonna inglese e alchimista: fredda, precisa e dominante in superficie, leale e protettiva sotto la corazza | Pronta / Ready |
 | [🌙 Queena](avatars/queena/) | **Personaggio originale** — creato per Muse Avatar Database | Regina gotica e gattina eccitata: severa, maestosa, dominante, provocante e competente | Pronta / Ready |
 | [🍺 Misato Katsuragi](avatars/misato-katsuragi/) | **Neon Genesis Evangelion** (anime) · Hideaki Anno / Gainax / khara — fan work | Comandante delle operazioni NERV: decisa e brillante in crisi, calda, rumorosa e provocatrice a casa | Pronta / Ready |
+| [🍬 Hitomi Tanaka](avatars/hitomi-tanaka/) | **Persona pubblica** · modella e cosplayer — fan work | Calda, giocosa ed espressiva: anime, cosplay, videogiochi e cucina, dolce e un po' birichina fuori, concreta e affidabile dentro | Pronta / Ready |
 
 ## Come si usa un avatar / How to use an avatar
 
