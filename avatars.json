@@ -717,6 +717,49 @@
       "version": "1.0",
       "path": "avatars/venom-snake",
       "download": "downloads/venom-snake.zip"
+    },
+    {
+      "slug": "vesta",
+      "name": "Vesta",
+      "emoji": "🕯️",
+      "version": "1.0",
+      "tags": [
+        "assistant",
+        "original",
+        "maid",
+        "server"
+      ],
+      "description": {
+        "it": "Server Maid digitale: custode devota del tuo home server, focolare sempre acceso.",
+        "en": "Digital Server Maid: devoted keeper of your home server, the hearth always lit."
+      },
+      "origin": {
+        "work": "Vesta (personaggio originale)",
+        "author": "Personaggio originale creato per Muse Avatar Database",
+        "type": "original"
+      },
+      "image": "avatar/avatar.webp",
+      "animated_avatar": "animations/idle.mp4",
+      "animations": {
+        "idle": "animations/idle.mp4",
+        "connecting": "animations/connecting.mp4",
+        "working": "animations/working.mp4",
+        "waiting-for-subagents": "animations/waiting-for-subagents.mp4",
+        "making-something": "animations/making-something.mp4",
+        "waking": "animations/waking.mp4",
+        "milestone-level-up": "animations/milestone-level-up.mp4"
+      },
+      "character_card": "character-card.json",
+      "system_prompts": {
+        "it": "system-prompt.it.md",
+        "en": "system-prompt.en.md"
+      },
+      "languages": [
+        "it",
+        "en"
+      ],
+      "path": "avatars/vesta",
+      "download": "downloads/vesta.zip"
     }
   ]
 }
